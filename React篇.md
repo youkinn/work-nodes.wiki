@@ -17,6 +17,7 @@ constructor(props) {
 <button onClick={this.deleteRow.bind(this, id)}>Delete Row</button>
 ```
 - 需要围绕render来写ui，有点拼字符串的感觉
+- 受控组件：一个状态一个处理函数，不累死才怪
 
 > 不错
 - 组件用class类来实现，组件实例既类实例。
@@ -24,6 +25,7 @@ constructor(props) {
 - 所有的状态都保存在实例的state属性中，this指向含义明显。
 - 单向数据流
 - 组件生命周期相对简单
+- 组合优于继承
 
 ##### 生命周期 - 2个阶段：1渲染 2等待更新
 - componentWillMount
